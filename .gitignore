@@ -1,0 +1,4 @@
+*.pfsx
+*.wav
+*.mp3
+corpus/**/raw/

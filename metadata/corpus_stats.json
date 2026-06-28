@@ -1,0 +1,10 @@
+{
+  "total_clips": 1,
+  "total_duration_sec": 558,
+  "registers": {"broadcast": 1},
+  "annotation_tiers": ["transcription", "disfluency", "prosody", "code-switch"],
+  "whisper_model": "small",
+  "annotation_tool": "ELAN 7.1",
+  "annotator": "Mustafa Raza",
+  "created": "2026-06-28"
+}
